@@ -15,7 +15,9 @@ If you are a natural person acting solely for yourself, the Licensor grants you 
 
 Every company, organization or group, regardless of size, revenue, legal form or nonprofit status, must first obtain a separate written license from the Licensor and pay the agreed fee. This includes schools, clubs, nonprofits and informal teams. The free grant does not cover anyone acting for or on behalf of such an entity, including employees, volunteers and contractors. An independent user who starts acting for a group must obtain that license before continuing on the group's behalf.
 
-To request terms, open a licensing inquiry at https://github.com/anon-atmoic/new-RP/issues. A request alone does not grant permission. Attribution remains required for paid use.
+The Licensor may grant a full or partial fee waiver on a case-by-case basis. A waiver applies only to the group and uses expressly approved in writing by the Licensor. All other conditions, including credit, still apply.
+
+To request terms or an exception, open a licensing inquiry at https://github.com/anon-atmoic/new-RP/issues. A request alone does not grant permission. Attribution remains required for paid use.
 
 ## Credit and modifications
 
